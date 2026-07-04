@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "rating": 4.8,
+    "review": "Una obra maestra de la ciencia ficción y la mente.",
+    "watched": true,
+    "posterUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": "2",
+    "title": "Interstellar",
+    "director": "Christopher Nolan",
+    "year": 2014,
+    "rating": 4.9,
+    "review": "Visualmente hermosa y emocionalmente devastadora.",
+    "watched": true,
+    "posterUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "id": "1783176263705",
+    "title": "The Grinch",
+    "director": "Yarrow Cheney, Scott Mosier",
+    "year": 2018,
+    "rating": 3.2,
+    "review": "",
+    "watched": true,
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BODQwOGFjNGEtMTg1ZS00MmY4LTg0NTctYjVlNTNjZjRmZTcxXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "id": "1783176319542",
+    "title": "The Avengers",
+    "director": "Joss Whedon",
+    "year": 2012,
+    "rating": 4,
+    "review": "",
+    "watched": false,
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg"
+  },
+  {
+    "id": "1783189893047",
+    "title": "The Super Mario Bros. Movie",
+    "director": "Aaron Horvath, Michael Jelenic, Pierre Leduc",
+    "year": 2023,
+    "rating": 3.5,
+    "review": "",
+    "watched": false,
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOGZlN2EzOTYtMzUzOS00NTM3LTg0MTQtZDVjZGM4YmJlNWNhXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg"
+  }
+]
